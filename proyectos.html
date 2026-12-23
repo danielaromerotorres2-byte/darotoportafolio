@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portafolio</title>
+
+    <link rel="stylesheet" href="styleproyect.css">
+    <link rel="shortcut icon" href="IMG/ICONO.ico" type="image/x-icon">
+
+    <script defer src="javaproyect.js"></script>
+</head>
+
+<body>
+
+    <img class="icono" src="IMG/ICONO.ico" alt="Icono">
+
+    <ul class="menu">
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="sobremi.html">SOBRE MI</a></li>
+        <li><a href="portafolio.html">PORTAFOLIO</a></li>
+        <li><a href="proyectos.html">PROYECTOS</a></li>
+        <li><a href="contactos.html">CONTACTOS</a></li>
+    </ul>
+
+    <ul class="submenu">
+        <li>
+            <button type="button" onclick="mostrar('digital')"
+                    aria-pressed="false">
+                DIGITAL
+            </button>
+        </li>
+        <li>
+            <button type="button" onclick="mostrar('ilustracion')"
+                    aria-pressed="false">
+                ILUSTRACIÓN
+            </button>
+        </li>
+        <li>
+            <button type="button" onclick="mostrar('editorial')"
+                    aria-pressed="false">
+                EDITORIAL
+            </button>
+        </li>
+    </ul>
+
+    <main id="galeria">
+
+        <button id="anterior" class="flecha" type="button"
+                aria-label="Imagen anterior" hidden>
+            &#10094;
+        </button>
+
+        <div class="contenido">
+
+            <div class="galeria">
+
+    <!-- DIGITAL -->
+    <section id="digital" class="proyectos" hidden>
+        <figure class="diapositiva">
+            <img src="IMG/digital1.jpeg" alt="Proyecto digital 1">
+        </figure>
+        <figure class="diapositiva" hidden>
+            <img src="IMG/digital2.jpeg" alt="Proyecto digital 2">
+        </figure>
+        <figure class="diapositiva" hidden>
+            <img src="IMG/digital3.png" alt="Proyecto digital 3">
+        </figure>
+        <figure class="diapositiva" hidden>
+            <img src="IMG/digital4.png" alt="Proyecto digital 4">
+        </figure>
+    </section>
+
+    <!-- ILUSTRACIÓN -->
+    <section id="ilustracion" class="proyectos" hidden>
+        <figure class="diapositiva">
+            <img src="IMG/ilus1.jpg" alt="Ilustración 1">
+        </figure>
+        <figure class="diapositiva" hidden>
+            <img src="IMG/ilus2.jpg" alt="Ilustración 2">
+        </figure>
+        <figure class="diapositiva" hidden>
+            <img src="IMG/ilus3.jpg" alt="Ilustración 3">
+        </figure>
+        <figure class="diapositiva" hidden>
+            <img src="IMG/ilus4.jpg" alt="Ilustración 4">
+        </figure>
+    </section>
+
+    <!-- EDITORIAL -->
+    <section id="editorial" class="proyectos" hidden>
+        <figure class="diapositiva">
+            <iframe
+                src="PDF/revistatumaco.pdf"
+                class="pdf"
+                title="Revista Tumaco">
+            </iframe>
+        </figure>
+    </section>
+
+    <!-- FLECHAS -->
+    <div id="controles" class="controles" hidden>
+
+        <button id="anterior"
+                type="button"
+                aria-label="Imagen anterior">
+            &#10094;
+        </button>
+
+        <button id="siguiente"
+                type="button"
+                aria-label="Imagen siguiente">
+            &#10095;
+        </button>
+
+        <span id="contador" aria-live="polite"></span>
+
+    </div>
+
+</div>

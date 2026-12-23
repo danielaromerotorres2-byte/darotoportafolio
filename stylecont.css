@@ -1,0 +1,128 @@
+
+  @import url(https://fonts.google.com/specimen/Cormorant);
+
+body { 
+    font-family: 'Cormorant', garamond, source-sans-pro;
+    background-color: #b6d0e0; 
+
+    margin: 0;
+    padding: 0;
+}
+
+.menu {
+    text-align: right;
+}
+.menu{
+    
+    font-family: Garamond;
+    border-radius: 30px;
+}
+.menu li a{
+    text-decoration: none;
+  
+    padding: 20px;
+    display: block;
+    color: #000000;
+    border-radius: 30px;
+    font-size: 20px;
+}
+.menu li {
+    display: inline-block;
+    text-align: center;
+   border-radius: 30px;
+} 
+.menu li a{
+   margin-top: 10px;
+   background: linear-gradient(to bottom, rgba(195, 171, 232, 0.578), rgb(79, 83, 135));
+    background-color: ;
+    border-radius: 30px;
+   
+}
+.titulo{
+    text-decoration:none;
+    background-color: rgb(240, 236, 247);
+    padding: 5px 50px;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Cormorant';
+    font-weight: bold;
+    font-style: italic;
+    font-size: 95px;
+    letter-spacing: 50px;
+}  
+
+.descripcion{
+    text-align: left;
+    font-family: 'source-sans-pro', sans-serif;
+    font-size: 20px;
+    margin-top: 20px;
+    padding: 0px 50px;
+    background-color: rgb(240, 236, 247);
+    padding: 10px 50px;
+}
+.icono {
+    width: 60px;
+    height: auto;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+.contenedor {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+.instagram {
+    position: absolute;
+    top: 50%;
+    left: 17%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(163, 139, 214, 0.65);
+    padding: 25px;
+    width: 20%;
+    border-radius: 20px;
+}
+.linkelidn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(164, 139, 214, 0.65);
+    padding: 25px;
+    width: 20%;
+    border-radius: 20px;
+}
+.gmail {
+    position: absolute;
+    top: 50%;
+    left: 83%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(139, 147, 214, 0.65);
+    padding: 25px;
+    width: 20%;
+    border-radius: 20px;
+    
+}
+.contact1 p{
+    font-family: cormorant;
+    font-size: 25px;
+    position: absolute;
+    top: 76%;
+    left: 14%;
+}
+.contact2 p{
+    font-family: cormorant;
+    font-size: 25px;
+    position: absolute;
+    top: 76%;
+    left: 82%;
+}
+.contact3 p{
+    font-family: cormorant;
+    font-size: 25px;
+    position: absolute;
+    top: 76%;
+    left: 47.5%;
+}
+

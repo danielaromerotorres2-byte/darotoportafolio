@@ -1,0 +1,98 @@
+
+  @import url(https://fonts.google.com/specimen/Cormorant);
+
+body { 
+    font-family: 'Cormorant', garamond, source-sans-pro;
+    background-color: rgba(199, 182,224, 0.578); 
+
+    margin: 0;
+    padding: 0;
+}
+
+.menu {
+    text-align: right;
+}
+.menu{
+    
+    font-family: Garamond;
+    border-radius: 30px;
+}
+.menu li a{
+    text-decoration: none;
+  
+    padding: 20px;
+    display: block;
+    color: #000000;
+    border-radius: 30px;
+    font-size: 20px;
+}
+.menu li {
+    display: inline-block;
+    text-align: center;
+   border-radius: 30px;
+} 
+.menu li a{
+   margin-top: 10px;
+   background: linear-gradient(to bottom, rgba(195, 171, 232, 0.578), rgb(79, 83, 135));
+    background-color: ;
+    border-radius: 30px;
+   
+}
+.titulo{
+    text-decoration:none;
+    background-color: rgb(240, 236, 247);
+    padding: 5px 50px;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Cormorant';
+    font-weight: bold;
+    font-style: italic;
+    font-size: 95px;
+    letter-spacing: 50px;
+}  
+
+.descripcion{
+    text-align: left;
+    font-family: 'source-sans-pro', sans-serif;
+    font-size: 20px;
+    margin-top: 20px;
+    padding: 0px 50px;
+    background-color: rgb(240, 236, 247);
+    padding: 10px 50px;
+}
+.icono {
+    width: 60px;
+    height: auto;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.contenedor {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.arcoiris {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: -50px 0 0 0;
+}
+
+.descripcion {
+    position: absolute;
+    top: 75%;
+    left: 17%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(164, 139, 214, 0.65);
+    padding: 25px;
+    width: 30%;
+    border-radius: 20px;
+    text-align: left;
+    font-size: 25px;
+    line-height: 1.5;
+    color: #000000;
+}

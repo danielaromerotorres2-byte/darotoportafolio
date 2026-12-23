@@ -1,0 +1,39 @@
+style sobre mi.css
+
+  @import url(https://fonts.google.com/specimen/Cormorant);
+
+body { 
+    font-family: 'Cormorant', garamond, source-sans-pro;
+    background-color: #4e4ea0; 
+
+    margin: 0;
+    padding: 0;
+}
+
+.menu {
+    text-align: right;
+}
+.menu{
+    
+    font-family: Garamond;
+    border-radius: 30px;
+}
+.menu li a{
+    text-decoration: none;
+  
+    padding: 20px;
+    display: block;
+    color: #000000;
+    border-radius: 30px;
+    font-size: 20px;
+}
+.menu li {
+    display: inline-block;
+    text-align: center;
+   border-radius: 30px;
+} 
+.menu li a{
+   margin-top: 10px;
+   background: linear-gradient(to bottom, rgba(195, 171, 232, 0.578), rgb(79, 83, 135));
+    background-color: ;
+    border-radius: 30px;
